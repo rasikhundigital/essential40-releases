@@ -1,20 +1,22 @@
 # Essential 40 for Android
 
-Essential 40 is Rasikhun Digital’s companion for reading, listening to, and studying fifty hadiths in Arabic and English. This repository is the official home for its Android installation files and version notes.
+The official Android download from Rasikhun Digital.
 
 ## Downloads
 
-Public Android builds appear under [Releases](https://github.com/rasikhundigital/essential40-releases/releases). If there are no releases listed, a public APK is not yet available.
+### [Download Essential 40 for Android](https://github.com/rasikhundigital/essential40-releases/releases/download/android-0.1.0-github-beta.2/Essential-40-Android-0.1.0-GitHub-Beta.2.apk)
 
-## Install or update
+Android 11 or later. No GitHub account needed.
 
-1. On your Android device, open the latest release and download the file ending in `.apk` under **Assets**.
-2. Open the file. If Android asks, allow the browser or file manager you used to install this app. You can turn that permission off after installation.
-3. Choose **Install** or **Update**, then open Essential 40.
+1. On your Android phone, tap the download link above.
+2. Open the downloaded file. If Android asks, tap **Settings** and turn on **Allow from this source**, then go back.
+3. Tap **Install** (or **Update**), then **Open**.
 
-To update, install a newer APK over your existing copy to keep your saved progress. If Android rejects the update, keep your existing installation and contact support before removing the app.
+Already using the GitHub version? Install the update over it to keep your progress. The Google Play edition keeps its own progress.
 
-For iPhone and iPad, use the [App Store](https://apps.apple.com/app/id6821771115). You can also [read Essential 40 on the web](https://rasikhundigital.com/explore/).
+على هاتف أندرويد، اضغط على رابط التنزيل أعلاه وافتح الملف. إذا طلب الهاتف الإذن، افتح **الإعدادات** وفعّل **السماح من هذا المصدر** ثم ارجع. اضغط على **تثبيت** ثم **فتح**.
+
+For iPhone or iPad, use the [App Store](https://apps.apple.com/app/id6821771115). You can also [read Essential 40 on the web](https://rasikhundigital.com/explore/) or see [all Android releases](https://github.com/rasikhundigital/essential40-releases/releases).
 
 ## Support
 
