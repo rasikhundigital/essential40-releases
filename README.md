@@ -4,7 +4,7 @@ The official Android download from Rasikhun Digital.
 
 ## Downloads
 
-### [Download Essential 40 for Android](https://github.com/rasikhundigital/essential40-releases/releases/download/android-0.1.0-github-beta.3/Essential-40-Android-0.1.0-GitHub-Beta.3.apk)
+### [Download Essential 40 for Android](https://github.com/rasikhundigital/essential40-releases/releases/download/android-0.1.0-github-build.66/Essential-40-Android-0.1.0-GitHub-Build-66.apk)
 
 Android 11 or later. No GitHub account needed.
 
